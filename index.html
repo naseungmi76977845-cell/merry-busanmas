@@ -262,9 +262,9 @@ $('#stage').onclick=()=>{const st=$('#stage');if(st.classList.contains('peek'))r
 (function(){const c=$('#snow'),x=c.getContext('2d');let W,H,f=[];function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}rs();addEventListener('resize',rs);
  for(let i=0;i<45;i++)f.push({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*2.5,v:.3+Math.random()*.8,p:Math.random()*6});
  (function a(){x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';x.strokeStyle='rgba(120,140,150,.35)';f.forEach(s=>{s.y+=s.v;s.p+=.02;s.x+=Math.sin(s.p)*.4;if(s.y>H){s.y=-5;s.x=Math.random()*W}x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fill();x.stroke()});requestAnimationFrame(a)})()})();
-/* 음악 (WebAudio 징글벨) */
-let ac,on=false,mt;const N=[[329,1],[329,1],[329,2],[329,1],[329,1],[329,2],[329,1],[392,1],[262,1.5],[294,.5],[329,3],[349,1],[349,1],[349,1.5],[349,.5],[349,1],[329,1],[329,1],[329,.5],[329,.5],[329,1],[294,1],[294,1],[329,1],[294,2],[392,2]];
-function play(){let t=ac.currentTime+.1,tot=0;N.forEach(([f,b])=>{const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.0001,t+tot);g.gain.exponentialRampToValueAtTime(.12,t+tot+.03);g.gain.exponentialRampToValueAtTime(.0001,t+tot+b*.3);o.connect(g).connect(ac.destination);o.start(t+tot);o.stop(t+tot+b*.3+.05);tot+=b*.32});mt=setTimeout(play,tot*1000+1200)}
+/* 음악 (밝은 징글벨) */
+let ac,on=false,mt;const N=[[659,1],[659,1],[659,2],[659,1],[659,1],[659,2],[659,1],[784,1],[523,1.5],[587,.5],[659,3],[698,1],[698,1],[698,1.5],[698,.5],[698,1],[659,1],[659,1],[659,.5],[659,.5],[659,1],[587,1],[587,1],[659,1],[587,2],[784,2]];
+function play(){let t=ac.currentTime+.05,tot=0,beat=.2;N.forEach(([f,b])=>{const d=b*beat;[[f,.07],[f*2,.035],[f*4,.012]].forEach(([hz,v])=>{const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=hz;g.gain.setValueAtTime(.0001,t+tot);g.gain.exponentialRampToValueAtTime(v,t+tot+.01);g.gain.exponentialRampToValueAtTime(.0001,t+tot+Math.max(.08,d*.82));o.connect(g).connect(ac.destination);o.start(t+tot);o.stop(t+tot+d+.02)});tot+=d});mt=setTimeout(play,tot*1000+280)}
 $('#mus').onclick=()=>{try{if(!on){ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();on=true;play();$('#mus').textContent='🔔'}else{on=false;clearTimeout(mt);ac.suspend();$('#mus').textContent='🔇'}}catch(e){santa("이 기기에서는 음악을 켤 수 없어요")}};
 /* 탑승권 이미지 */
 function ticket(){const c=document.createElement('canvas');c.width=900;c.height=560;const x=c.getContext('2d');
