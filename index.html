@@ -5,7 +5,6 @@
 <title>메리 부산마스! 여덟 식구의 특별한 크리스마스</title>
 <meta name="claude:search" content="가족 8명을 위한 크리스마스 부산 1박 2일 여행 모바일 초대장입니다. 이름을 입력해 봉투를 열고 일정, 파티 프로그램, 개인 탑승권을 확인합니다. 빈티지 크리스마스 엽서 느낌의 딥그린과 레드 디자인이며 초대장, 카운트다운, 여행 일정표로도 부를 수 있습니다.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="메리 부산마스! 🎅 여덟 식구의 특별한 크리스마스">
 <meta property="og:description" content="올해 산타는 부산으로 갑니다! 비밀 초대장을 열어보세요.">
 <meta property="og:type" content="website">
@@ -38,7 +37,7 @@ input{width:100%;font-family:'Gaegu';font-size:24px;text-align:center;border:non
 .sub{color:var(--green);font-size:22px}
 .gold{color:var(--gold)}
 /* intro */
-#envwrap{position:relative;width:260px;height:170px;margin:80px auto 6px}
+#envwrap{position:relative;width:260px;height:170px;margin:34px auto 6px}#s0.op>.sub:first-child{opacity:0;transition:opacity .4s}
 .env{position:absolute;inset:30px 0 0;background:var(--red);border-radius:6px;box-shadow:0 5px 0 #7d171c;z-index:2}
 .flap{position:absolute;left:0;right:0;top:30px;height:90px;background:#c8353b;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s cubic-bezier(.5,0,.3,1) .45s,z-index 0s 1.1s;z-index:3}
 .letter{position:absolute;left:18px;right:18px;top:34px;height:120px;background:var(--cream);border-radius:4px;z-index:1;transition:transform 1.1s cubic-bezier(.3,.8,.3,1) 1.1s;font-size:15px;padding:12px}
@@ -90,17 +89,17 @@ input{width:100%;font-family:'Gaegu';font-size:24px;text-align:center;border:non
 .gifts{font-size:34px;margin-top:6px}
 .gifts span{cursor:pointer;display:inline-block}
 /* ticket */
-.tk{background:var(--cream);border:3px solid var(--green);border-radius:14px;margin:12px 0;text-align:left;position:relative;overflow:hidden}
+.tk{background:var(--cream);background-image:repeating-linear-gradient(135deg,rgba(201,151,58,.07) 0 6px,transparent 6px 12px);border:3px solid var(--green);border-radius:16px;margin:16px 0;text-align:left;position:relative;overflow:hidden;box-shadow:0 8px 0 rgba(31,74,56,.22),0 14px 18px rgba(0,0,0,.18);transform:rotate(-1deg)}.tk .bp{font-size:13px;border:1.5px solid var(--gold);color:var(--gold);padding:2px 8px;border-radius:4px;letter-spacing:1px}.tk .rt{display:flex;align-items:center;justify-content:space-between;padding:12px 16px 4px}.tk .rt small{display:block;font-family:'Jua';font-size:13px;color:var(--red)}.tk .rt b{font-family:'Jua';font-size:22px;font-weight:400;color:var(--green)}.tk .tr{flex:1;text-align:center;color:var(--gold);font-size:18px;letter-spacing:2px;white-space:nowrap}.tk .bar{height:46px;margin:12px auto 2px;width:78%;background:repeating-linear-gradient(90deg,#3a2a22 0 2px,transparent 2px 4px,#3a2a22 4px 5px,transparent 5px 9px,#3a2a22 9px 12px,transparent 12px 14px,#3a2a22 14px 15px,transparent 15px 18px)}.tk .bn{font-family:'Jua';font-size:13px;letter-spacing:4px;color:var(--ink)}
 .tk .hd{background:var(--green);color:var(--cream);font-family:'Jua';padding:10px 14px;display:flex;justify-content:space-between;align-items:center}
 .tk .bd{padding:12px 16px;display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;font-size:18px;border-bottom:3px dashed var(--gold)}
 .tk .bd div{line-height:1.1}.tk .bd small{display:block;font-size:13px;color:var(--red);font-family:'Jua'}
 .tk .bd .w{grid-column:1/3}
-.tk .ft{padding:10px 14px;font-size:16px;text-align:center}
-.tk::before,.tk::after{content:"";position:absolute;width:20px;height:20px;border-radius:50%;background:var(--paper);top:calc(100% - 82px);border:3px solid var(--green)}
-.tk .stp{position:absolute;right:12px;bottom:56px;font-size:34px;opacity:.5;transform:rotate(-12deg)}
+.tk .ft{position:relative;padding:16px 14px 12px;font-size:16px;text-align:center}
+.tk .ft::before,.tk .ft::after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:var(--paper);top:-15px;border:3px solid var(--green)}.tk .ft::before{left:-16px}.tk .ft::after{right:-16px}
+.tk .stp{position:absolute;top:124px;right:16px;width:66px;height:66px;border:3px double var(--red);border-radius:50%;color:var(--red);font-family:'Jua';font-size:11px;line-height:1.2;display:grid;place-items:center;text-align:center;opacity:.75;transform:rotate(-14deg)}
 #modal{position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:80;display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;color:#fff}
 #modal.show{display:flex}
-#modal img{max-width:100%;border-radius:8px}
+#modal img{width:auto;height:auto;max-width:100%;max-height:68vh;object-fit:contain;border-radius:8px}#modal p{margin:0 0 10px;font-size:18px}
 /* final */
 .fam{font-size:38px;line-height:1.1;margin:6px 0}
 #done{font-size:26px;color:var(--red);margin-top:16px;display:none}
@@ -122,7 +121,7 @@ input{width:100%;font-family:'Gaegu';font-size:24px;text-align:center;border:non
 
 <!-- 0 -->
 <section class="scr" id="s0">
- <div class="sub">“띵동! 북극에서 편지가 도착했어요!”</div>
+ <div class="sub">“띵동! 편지가 도착했어요!”</div>
  <div id="envwrap"><div class="letter"></div><div class="env"></div><div class="flap"></div><div class="seal">M</div></div>
  <div class="big" style="font-size:40px">MERRY BUSANMAS!</div>
  <h2 style="font-size:30px;color:var(--green)">메리 부산마스!</h2>
@@ -182,18 +181,18 @@ input{width:100%;font-family:'Gaegu';font-size:24px;text-align:center;border:non
 <section class="scr" id="s4">
  <h2 style="font-size:26px;color:var(--green);margin-top:10px">나의 크리스마스 탑승권</h2>
  <div class="tk">
-  <div class="hd"><span>🚂 MERRY BUSANMAS EXPRESS</span><span>🎄</span></div>
+  <div class="hd"><span>🚂 MERRY BUSANMAS EXPRESS</span><span class="bp">BOARDING PASS</span></div>
+  <div class="rt"><div><small>FROM</small><b>NORTH POLE</b></div><span class="tr">····🚂····</span><div style="text-align:right"><small>TO</small><b>BUSAN</b></div></div>
   <div class="bd">
    <div class="w"><small>PASSENGER</small><b style="font-size:26px;color:var(--red)" class="nm"></b></div>
-   <div><small>DESTINATION</small>BUSAN</div><div><small>DATE</small>2026.12.25</div>
+   <div><small>BOARDING</small>20:00</div><div><small>DATE</small>2026.12.25</div>
    <div><small>CLASS</small>FAMILY VIP</div><div><small>SEAT</small>행복석</div>
    <div><small>TICKET NO</small>MB1225</div><div><small>STATUS</small>초대 완료</div>
   </div>
-  <div class="ft">본 탑승권은 행복한 추억, 맛있는 음식,<br>신나는 게임과 푸짐한 선물을 보장합니다.</div>
-  <div class="stp">📮</div>
+  <div class="ft">본 탑승권은 행복한 추억, 맛있는 음식,<br>신나는 게임과 푸짐한 선물을 보장합니다.<div class="bar"></div><div class="bn">MB1225 · 2026.12.25</div></div>
+  <div class="stp">SANTA<br>APPROVED</div>
  </div>
- <button class="btn g" id="save">내 탑승권 저장하기</button><br>
- <button class="btn" data-go="5">다음으로</button>
+ <button class="btn g" id="save">내 탑승권 저장하기</button>
 </section>
 
 <!-- 5 -->
@@ -208,7 +207,7 @@ input{width:100%;font-family:'Gaegu';font-size:24px;text-align:center;border:non
 </section>
 
 <div id="santa"><b>🎅</b><span id="smsg"></span></div>
-<div id="modal"><p>이미지를 길게 눌러 저장하세요 📲</p><img id="mimg" alt="탑승권"><button class="btn" id="mclose">닫기</button></div>
+<div id="modal"><p>이미지를 길게 눌러 저장하세요 📲</p><img id="mimg" alt="탑승권"><button class="btn" id="mclose">저장했어요</button></div>
 </div>
 
 <script>
@@ -243,7 +242,7 @@ tick();setInterval(tick,1000);
 $('#open').onclick=()=>{const v=$('#nm').value.replace(/\s/g,'');
  if(!v){santa("앗! 이름을 먼저 알려주세요!");return}
  if(!NAMES.includes(v)){$('#s0').classList.add('shake');setTimeout(()=>$('#s0').classList.remove('shake'),400);santa("앗! 초대장에 없는 이름이에요. 초대받은 가족의 이름을 입력해 주세요!",2800);return}
- name=v;$('#envwrap').classList.add('open');$('#open').disabled=true;setTimeout(()=>{show(1);setTimeout(()=>{$('#envwrap').classList.remove('open');$('#open').disabled=false},800)},3000)};
+ name=v;$('#s0').classList.add('op');$('#envwrap').classList.add('open');$('#open').disabled=true;setTimeout(()=>{show(1);setTimeout(()=>{$('#envwrap').classList.remove('open');$('#s0').classList.remove('op');$('#open').disabled=false},800)},3000)};
 $('#nm').addEventListener('keydown',e=>{if(e.key==='Enter')$('#open').click()});
 /* 일정 */
 function render(i){const D=DAYS[i];$('#dt').textContent=D.t;$('#dd2').textContent=D.d;
@@ -276,9 +275,20 @@ function ticket(){const c=document.createElement('canvas');c.width=900;c.height=
  x.setLineDash([12,8]);x.strokeStyle='#c9973a';x.lineWidth=4;x.beginPath();x.moveTo(30,478);x.lineTo(870,478);x.stroke();x.setLineDash([]);
  x.fillStyle='#3a2a22';x.font='22px Gaegu,sans-serif';x.textAlign='center';x.fillText('본 탑승권은 행복한 추억, 맛있는 음식,',450,508);x.fillText('신나는 게임과 푸짐한 선물을 보장합니다.',450,536);
  x.font='80px serif';x.globalAlpha=.55;x.fillText('📮',790,430);return c}
-$('#save').onclick=async()=>{const c=ticket();const url=c.toDataURL('image/png');$('#mimg').src=url;$('#modal').classList.add('show');
+$('#save').onclick=async()=>{const c=ticket2();const url=c.toDataURL('image/png');$('#mimg').src=url;$('#modal').classList.add('show');
  try{const b=await new Promise(r=>c.toBlob(r));const f=new File([b],'busanmas-ticket.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f],title:'메리 부산마스 탑승권'})}catch(e){}};
-$('#mclose').onclick=()=>$('#modal').classList.remove('show');
+$('#mclose').onclick=()=>{$('#modal').classList.remove('show');show(5)};
+function ticket2(){const c=document.createElement('canvas');c.width=900;c.height=830;const x=c.getContext('2d');const R=(a,b,w,h,r)=>{x.beginPath();x.roundRect?x.roundRect(a,b,w,h,r):x.rect(a,b,w,h)};
+ x.fillStyle='#fbf5e6';x.fillRect(0,0,900,830);R(20,20,860,790,22);x.fillStyle='#f7efdc';x.fill();x.strokeStyle='#1f4a38';x.lineWidth=6;x.stroke();
+ R(20,20,860,92,[22,22,0,0]);x.fillStyle='#1f4a38';x.fill();x.fillStyle='#f7efdc';x.textAlign='left';x.font='bold 38px Jua,sans-serif';x.fillText('🚂 MERRY BUSANMAS EXPRESS',50,80);x.textAlign='right';x.font='20px Jua,sans-serif';x.fillStyle='#c9973a';x.fillText('BOARDING PASS',850,78);
+ x.textAlign='left';x.fillStyle='#b3262d';x.font='20px Jua,sans-serif';x.fillText('FROM',50,160);x.textAlign='right';x.fillText('TO',850,160);x.fillStyle='#1f4a38';x.font='40px Jua,sans-serif';x.textAlign='left';x.fillText('NORTH POLE',50,205);x.textAlign='right';x.fillText('BUSAN',850,205);x.textAlign='center';x.fillStyle='#c9973a';x.font='34px sans-serif';x.fillText('···🚂···',450,200);
+ x.textAlign='left';const F=[['PASSENGER',name,50,255,310],['BOARDING','20:00',50,380,418],['DATE','2026.12.25',480,380,418],['CLASS','FAMILY VIP',50,460,498],['SEAT','행복석',480,460,498],['TICKET NO','MB1225',50,540,578],['STATUS','초대 완료',480,540,578]];
+ F.forEach(([l,v,a,b,d])=>{x.fillStyle='#b3262d';x.font='20px Jua,sans-serif';x.fillText(l,a,b);x.fillStyle=l==='PASSENGER'?'#b3262d':'#3a2a22';x.font=(l==='PASSENGER'?'bold 66px':'36px')+' Gaegu,Jua,sans-serif';x.fillText(v,a,d)});
+ x.save();x.translate(760,300);x.rotate(-.25);x.strokeStyle='#b3262d';x.globalAlpha=.7;x.lineWidth=5;x.beginPath();x.arc(0,0,62,0,7);x.stroke();x.lineWidth=2;x.beginPath();x.arc(0,0,54,0,7);x.stroke();x.fillStyle='#b3262d';x.font='bold 22px Jua,sans-serif';x.textAlign='center';x.fillText('SANTA',0,-2);x.fillText('APPROVED',0,24);x.restore();
+ x.setLineDash([14,9]);x.strokeStyle='#c9973a';x.lineWidth=4;x.beginPath();x.moveTo(40,620);x.lineTo(860,620);x.stroke();x.setLineDash([]);[20,880].forEach(px=>{x.beginPath();x.arc(px,620,22,0,7);x.fillStyle='#fbf5e6';x.fill();x.strokeStyle='#1f4a38';x.lineWidth=6;x.stroke()});
+ x.fillStyle='#3a2a22';x.textAlign='center';x.font='22px Gaegu,sans-serif';x.fillText('본 탑승권은 행복한 추억, 맛있는 음식,',450,672);x.fillText('신나는 게임과 푸짐한 선물을 보장합니다.',450,704);
+ let px=190,i=0;while(px<710){const w=[2,3,5,2,4,3][i%6]+(i*7%3);x.fillRect(px,725,w,46);px+=w+[3,4,2,5,3][i%5];i++}
+ x.font='18px Jua,sans-serif';x.fillText('MB1225 · 2026.12.25',450,800);return c}
 /* 출발! */
 $('#go').onclick=()=>{const E=['❄️','⭐','🎊','🎁','🎉','✨'];for(let i=0;i<70;i++){const p=document.createElement('div');p.className='pt';p.textContent=E[i%6];p.style.left=Math.random()*100+'vw';p.style.fontSize=16+Math.random()*20+'px';p.style.animationDuration=2+Math.random()*2.5+'s';p.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),5500)}
  $('#done').style.display='block';$('#go').textContent='🎄 탑승 중...';$('#s5').scrollTo({top:999,behavior:'smooth'})};
